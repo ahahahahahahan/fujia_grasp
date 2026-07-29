@@ -1,0 +1,23 @@
+# 超过 GitHub 100MB 限制
+stp/*.stp
+
+# 体积较大、可本地再放的模型与调试数据
+*.pt
+data/debug/
+data/yolo_runs/
+data/yolo_dataset/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp

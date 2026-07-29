@@ -1,0 +1,69 @@
+calibration:
+  T_ee_cam_path: data/calibration/T_ee_cam.npy
+camera:
+  depth_max_m: 0.5
+  depth_min_m: 0.01
+  depth_scale: 0.001
+  eye_in_hand:
+    exposure: 10000
+    fps: 30
+    resolution:
+    - 640
+    - 480
+    serial_number: '352122270991'
+gripper:
+  open_width: 0.082
+perception:
+  mask_erode_pixels: 3
+  sam2:
+    checkpoint: /workspace0/home_files/Desktop/ZGJ/Grounded-SAM-2/checkpoints/sam2.1_hiera_large.pt
+    model_cfg: configs/sam2.1/sam2.1_hiera_l.yaml
+    prompt_box:
+    - 200
+    - 110
+    - 370
+    - 480
+    prompt_type: box
+  yolo:
+    conf_threshold: 0.5
+    weights_path: data/yolo_best.pt
+robot:
+  approach_speed_m_per_s: 0.03
+  grasp_z_offset: -0.055
+  home_joints:
+  - 0.033
+  - 0.118
+  - -0.123
+  - -1.958
+  - -0.013
+  - 2.142
+  - 1.511
+  lift_height_m: 0.12
+  move_hz: 10
+  observe_pose:
+  - 0.5951
+  - -0.0071
+  - 0.2852
+  - -0.6984
+  - 0.7142
+  - -0.0457
+  - 0.0137
+  place_pose:
+  - 0.5082
+  - -0.1159
+  - 0.0931
+  - -0.6769
+  - 0.7329
+  - -0.0653
+  - -0.0204
+  pre_grasp_retreat_m: 0.1
+  safety_box:
+    xyz_high:
+    - 0.7
+    - 0.4
+    - 0.55
+    xyz_low:
+    - 0.2
+    - -0.4
+    - 0.02
+  server_url: http://127.0.0.1:5001
